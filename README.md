@@ -1,12 +1,6 @@
-<div align="center">
-  <img src="profile_header.svg" width="100%" alt="Farhan Shayan - Machine Learning // Deep Learning"/>
-</div>
-
----
-
-<div align="center">
-  <img src="portfolio_showcase.svg" width="100%" alt="Certifications, Featured Projects and Tech Stack"/>
-</div>
+<p align="center">
+  <img src="./profile_combined.svg" width="100%" alt="Farhan Shayan" />
+</p>
 
 ## 📈 CONTRIBUTION ANALYTICS
 
