@@ -12,11 +12,15 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=farhanshn&bg_color=0d1117&color=00d1ff&line=00d1ff&point=ffffff&area=true&area_color=00d1ff&hide_border=true&custom_title=Farhan%20Shayan%27s%20Contribution%20Graph&v=2" width="100%"/>
+<img alt="Animated contribution graph" src="https://raw.githubusercontent.com/farhanshn/farhanshn/output/activity-graph.svg?v=1" width="100%"/>
 
 ## 🐍 CONTRIBUTION ACTIVITY
 
-<img alt="Contribution snake" src="https://raw.githubusercontent.com/farhanshn/farhanshn/output/github-snake-dark.svg?v=2" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/farhanshn/farhanshn/output/github-snake-dark.svg?v=3">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/farhanshn/farhanshn/output/github-snake.svg?v=3">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/farhanshn/farhanshn/output/github-snake-dark.svg?v=3" width="100%">
+</picture>
 
 </div>
 
