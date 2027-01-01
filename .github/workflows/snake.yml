@@ -21,12 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake-dark.svg?color_snake=#f4a6c0&color_dots=#1b1f33,#3a4482,#6f7fe0,#97a6f5,#d3dbff&color_dot_border=#151829&sizeDotBorderRadius=3
-            dist/github-snake.svg?color_snake=#e0709a&color_dots=#ebedf5,#c5cbf5,#97a6f5,#6f7fe0,#3a4482&color_dot_border=#ffffff&sizeDotBorderRadius=3
+      - run: mkdir -p dist
 
       - name: Generate animated activity graph
         run: python3 scripts/activity_graph.py
@@ -34,6 +29,13 @@ jobs:
           GH_USER: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OUT: dist/activity-graph.svg
+
+      - name: Generate 2027 black and white snake
+        run: python3 scripts/snake_year.py
+        env:
+          YEAR: "2027"
+          GH_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
