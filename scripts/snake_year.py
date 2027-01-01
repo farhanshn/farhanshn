@@ -42,13 +42,14 @@ def build(levels, colors, snake):
             path.append(pos)
             if left.pop(pos, None):
                 eaten[pos] = len(path) - 1
+       # move around first, so new squares stay visible before they are eaten
+    rnd = random.Random(YEAR)
+    food, left = left, {}
+    while len(path) < 100:
+        walk((rnd.randrange(2, 52), rnd.randrange(7)))
+    left = food
     while left:
         walk(min(left, key=lambda c: (left[c], abs(c[0] - pos[0]) + abs(c[1] - pos[1]), c)))
-    if len(path) < 60:  # little or no data yet: wander around
-        rnd = random.Random(YEAR)
-        keys = sorted(cells)
-        while len(path) < 120:
-            walk(rnd.choice(keys))
     walk((0, 0))
 
     n, dur = len(path), len(path) * 0.1
