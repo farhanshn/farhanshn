@@ -10,11 +10,22 @@
 
 ## 🐍 CONTRIBUTION ACTIVITY
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/farhanshn/farhanshn/output/github-snake-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/farhanshn/farhanshn/output/github-snake.svg?v=3">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/farhanshn/farhanshn/output/github-snake-dark.svg?v=3" width="100%">
-</picture>
+ <h3 align="center">2027</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/farhanshn/farhanshn/output/snake-2027-dark.svg">
+    <img alt="2027 snake" src="https://raw.githubusercontent.com/farhanshn/farhanshn/output/snake-2027.svg">
+  </picture>
+</p>
+
+<h3 align="center">2026</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-2026-dark.svg">
+    <img alt="2026 snake" src="assets/snake-2026.svg">
+  </picture>
+</p> 
+
 
 </div>
 
